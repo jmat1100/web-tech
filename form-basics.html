@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Form | My Class Website</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-form {
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 1em;
+            border: 1px solid #ccc;
+            border-radius: 1em;
+        }
+
+        .contact-form ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .contact-form li + li {
+            margin-top: 1em;
+        }
+
+        .contact-form .field-label {
+            display: block;
+            margin-bottom: 0.25em;
+        }
+
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form input[type="tel"],
+        .contact-form textarea {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 0.4em;
+            border: 1px solid #999;
+            font: inherit;
+        }
+
+        .contact-form textarea {
+            min-height: 5em;
+        }
+
+        .contact-form fieldset label {
+            display: inline-block;
+            margin-right: 0.75em;
+        }
+
+        .contact-form input[type="tel"]:valid {
+            border: 2px solid green;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jacob</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a><br><br>
+        <a href="bootstrap.html">Bootstrap</a><br><br>
+        <a href="grid.html">CSS Grid</a><br><br>
+        <a href="timer.html">Countdown Timer</a>
+    </nav>
+
+    <main>
+        <h2>Contact Form</h2>
+
+        <form class="contact-form" method="post">
+            <ul>
+                <li>
+                    <label class="field-label" for="name">Name</label>
+                    <input type="text" id="name" name="user_name">
+                </li>
+
+                <li>
+                    <label class="field-label" for="mail">Email</label>
+                    <input type="email" id="mail" name="user_mail">
+                </li>
+
+                <li>
+                    <fieldset>
+                        <legend>Preferred contact method</legend>
+
+                        <label>
+                            <input type="radio" name="contact_method" value="text">
+                            Text
+                        </label>
+
+                        <label>
+                            <input type="radio" name="contact_method" value="phone">
+                            Phone
+                        </label>
+
+                        <label>
+                            <input type="radio" name="contact_method" value="email">
+                            Email
+                        </label>
+                    </fieldset>
+                </li>
+
+                <li>
+                    <label class="field-label" for="phone">Phone number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="user_phone"
+                        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                        placeholder="505-224-3000"
+                        aria-describedby="phone-format"
+                        required
+                    >
+                    <small id="phone-format">Use the format 505-224-3000.</small>
+                </li>
+
+                <li>
+                    <label class="field-label" for="msg">Message</label>
+                    <textarea id="msg" name="user_message"></textarea>
+                </li>
+
+                <li>
+                    <button type="submit">Send your message</button>
+                </li>
+            </ul>
+        </form>
+    </main>
+
+    <footer>
+        <p>Jacob Martinez | My Class Website</p>
+    </footer>
+</body>
+</html>

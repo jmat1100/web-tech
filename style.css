@@ -1,0 +1,52 @@
+/* the styles for the HTML elements */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #142850;
+    height: 20%;
+    padding: 20px;
+}
+
+nav {
+    background-color: #27496d;
+    width: 20%;
+    height: 65%;
+    float: left;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+}
+
+main {
+    background-color: #e3f2fd;
+    height: 65%;
+    margin-left: 20%;
+    padding: 25px;
+}
+
+footer {
+    background-color: #90caf9;
+    clear: both;
+    height: 15%;
+    padding: 20px;
+}
+
+header h1 {
+    color: white;
+}
